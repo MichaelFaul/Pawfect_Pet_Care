@@ -1,0 +1,17 @@
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    width: 100%;
+  }
+#gallery{
+    margin-bottom: 5em;
+}
+#services{
+    margin-bottom: 5em;
+}
+#faq{
+    margin-bottom: 10em;
+}
+body{
+    background-color: gray;
+}
